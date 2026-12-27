@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="300" viewBox="0 0 390 300">
+<rect width="390" height="300" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="18" cy="17" r="4" fill="#ff5f56"/><circle cx="32" cy="17" r="4" fill="#ffbd2e"/><circle cx="46" cy="17" r="4" fill="#27c93f"/>
+<text x="195" y="20" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="10">davy@github: ~/identity</text>
+<g fill="#39d353" font-family="monospace" font-size="13" xml:space="preserve">
+<text x="22" y="65">       .-=========-.</text>
+<text x="22" y="82">      /  .-------.  \</text>
+<text x="22" y="99">     |  /  o   o  \  |</text>
+<text x="22" y="116">     | |     ^     | |</text>
+<text x="22" y="133">     | |   \___/   | |</text>
+<text x="22" y="150">      \ \         / /</text>
+<text x="22" y="167">       '-----------'</text>
+<text x="22" y="201" fill="#8b949e">  ┌────────────────────────────┐</text>
+<text x="22" y="221" fill="#e6edf3">  │  D A V Y  //  DEVELOPER    │</text>
+<text x="22" y="241" fill="#8b949e">  └────────────────────────────┘</text>
+<text x="22" y="273" fill="#39d353">  $ building the future, one commit at a time_</text>
+</g></svg>

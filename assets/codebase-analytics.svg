@@ -1,7 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420">
-<rect x="1" y="1" width="858" height="418" rx="10" fill="#0d1117" stroke="#30363d"/>
-<circle cx="18" cy="17" r="4" fill="#ff5f56"/><circle cx="32" cy="17" r="4" fill="#ffbd2e"/><circle cx="46" cy="17" r="4" fill="#27c93f"/>
-<text x="430.0" y="19" fill="#c9d1d9" font-family="monospace" font-size="11" text-anchor="middle">davydashiel@github: ~/codebase-analytics</text>
-<text x="430.0" y="202.0" fill="#39d353" font-family="monospace" font-size="20" text-anchor="middle">CODEBASE ANALYTICS</text>
-<text x="430.0" y="230.0" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">Repository and line statistics populate after the first workflow run.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="500" viewBox="0 0 860 500" role="img" aria-label="Codebase analytics: lines authored, live codebase, top repositories and languages">
+  <style>
+    text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .title { fill: #8b949e; font-size: 12px; }
+    .label { fill: #8b949e; font-size: 10px; letter-spacing: 1px; }
+    .section { fill: #8b949e; font-size: 11px; letter-spacing: 1.2px; }
+    .value { font-size: 24px; font-weight: 700; }
+    .sub { fill: #6e7681; font-size: 10px; }
+    .name { fill: #e6edf3; font-size: 13px; }
+    .rank { fill: #6e7681; font-size: 12px; }
+    .num { fill: #8b949e; font-size: 12px; }
+    .month { fill: #6e7681; font-size: 10px; }
+    .mval { fill: #8b949e; font-size: 9px; }
+    .foot { fill: #8b949e; font-size: 11px; }
+    .accent { fill: #39d0d8; }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="499" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <path d="M0.5 10.5 a10 10 0 0 1 10 -10 H849.5 a10 10 0 0 1 10 10 V34 H0.5 Z" fill="#161b22"/>
+  <line x1="0.5" y1="34" x2="859.5" y2="34" stroke="#30363d"/>
+  <circle cx="20" cy="17" r="5" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="5" fill="#ffbd2e"/>
+  <circle cx="56" cy="17" r="5" fill="#27c93f"/>
+  <text x="430" y="21" class="title" text-anchor="middle">davydashiel@github: ~/codebase --analytics</text>
+  <rect x="20.0" y="50" width="196.0" height="70" rx="6" fill="#161b22" stroke="#21262d"/><text x="34.0" y="70" class="label">LINES AUTHORED</text><text x="34.0" y="98" class="value" fill="#3fb950">2,674</text><text x="34.0" y="113" class="sub">all-time · lines added by me</text>
+  <rect x="228.0" y="50" width="196.0" height="70" rx="6" fill="#161b22" stroke="#21262d"/><text x="242.0" y="70" class="label">LIVE CODEBASE</text><text x="242.0" y="98" class="value" fill="#39d0d8">2,674</text><text x="242.0" y="113" class="sub">current lines across repos</text>
+  <rect x="436.0" y="50" width="196.0" height="70" rx="6" fill="#161b22" stroke="#21262d"/><text x="450.0" y="70" class="label">LAST 30 DAYS</text><text x="450.0" y="98" class="value" fill="#ffa657">+2,674</text><text x="450.0" y="113" class="sub">lines authored</text>
+  <rect x="644.0" y="50" width="196.0" height="70" rx="6" fill="#161b22" stroke="#21262d"/><text x="658.0" y="70" class="label">REPOSITORIES</text><text x="658.0" y="98" class="value" fill="#d2a8ff">3</text><text x="658.0" y="113" class="sub">3 public · 0 private</text>
+  <text x="20" y="150" class="section">TOP REPOSITORIES BY LINES</text>
+  <text x="452" y="150" class="section">LINES BY LANGUAGE</text>
+  <line x1="20" y1="158" x2="412" y2="158" stroke="#21262d"/>
+  <line x1="452" y1="158" x2="840" y2="158" stroke="#21262d"/>
+  <text x="20" y="182" class="rank">01</text><text x="48" y="182" class="name">davydashiel</text><rect x="236" y="174" width="120" height="6" rx="3" fill="#161b22"/><rect x="236" y="174" width="120.0" height="6" rx="3" fill="#3fb950"/><text x="412" y="182" class="num" text-anchor="end">2,190</text>
+  <text x="20" y="208" class="rank">02</text><text x="48" y="208" class="name">AirBridge</text><rect x="236" y="200" width="120" height="6" rx="3" fill="#161b22"/><rect x="236" y="200" width="26.5" height="6" rx="3" fill="#2ea04366"/><text x="412" y="208" class="num" text-anchor="end">484</text>
+  <text x="20" y="234" class="rank">03</text><text x="48" y="234" class="name">Davy-portfolio</text><rect x="236" y="226" width="120" height="6" rx="3" fill="#161b22"/><rect x="236" y="226" width="3.0" height="6" rx="3" fill="#2ea04366"/><text x="412" y="234" class="num" text-anchor="end">0</text>
+  <rect x="452" y="173" width="10" height="10" rx="2" fill="#3572A5"/><text x="472" y="182" class="name">Python</text><rect x="622" y="174" width="120" height="6" rx="3" fill="#161b22"/><rect x="622" y="174" width="120.0" height="6" rx="3" fill="#3572A5"/><text x="840" y="182" class="num" text-anchor="end">2,516</text>
+  <rect x="452" y="199" width="10" height="10" rx="2" fill="#F1E05A"/><text x="472" y="208" class="name">JavaScript</text><rect x="622" y="200" width="120" height="6" rx="3" fill="#161b22"/><rect x="622" y="200" width="5.6" height="6" rx="3" fill="#F1E05A"/><text x="840" y="208" class="num" text-anchor="end">117</text>
+  <rect x="452" y="225" width="10" height="10" rx="2" fill="#C1F12E"/><text x="472" y="234" class="name">Batchfile</text><rect x="622" y="226" width="120" height="6" rx="3" fill="#161b22"/><rect x="622" y="226" width="3.0" height="6" rx="3" fill="#C1F12E"/><text x="840" y="234" class="num" text-anchor="end">17</text>
+  <rect x="452" y="251" width="10" height="10" rx="2" fill="#8250DF"/><text x="472" y="260" class="name">CSS</text><rect x="622" y="252" width="120" height="6" rx="3" fill="#161b22"/><rect x="622" y="252" width="3.0" height="6" rx="3" fill="#8250DF"/><text x="840" y="260" class="num" text-anchor="end">13</text>
+  <rect x="452" y="277" width="10" height="10" rx="2" fill="#E34C26"/><text x="472" y="286" class="name">HTML</text><rect x="622" y="278" width="120" height="6" rx="3" fill="#161b22"/><rect x="622" y="278" width="3.0" height="6" rx="3" fill="#E34C26"/><text x="840" y="286" class="num" text-anchor="end">11</text>
+  <text x="20" y="344" class="section">LINES AUTHORED PER MONTH · LAST 12 MONTHS</text>
+  <line x1="20" y1="352" x2="840" y2="352" stroke="#21262d"/>
+  <rect x="37.2" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="37.2" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="54.2" y="367" class="mval" text-anchor="middle">·</text><text x="54.2" y="444" class="month" text-anchor="middle">Jan</text>
+  <rect x="105.5" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="105.5" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="122.5" y="367" class="mval" text-anchor="middle">·</text><text x="122.5" y="444" class="month" text-anchor="middle">Feb</text>
+  <rect x="173.8" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="173.8" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="190.8" y="367" class="mval" text-anchor="middle">·</text><text x="190.8" y="444" class="month" text-anchor="middle">Mar</text>
+  <rect x="242.2" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="242.2" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="259.2" y="367" class="mval" text-anchor="middle">·</text><text x="259.2" y="444" class="month" text-anchor="middle">Apr</text>
+  <rect x="310.5" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="310.5" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="327.5" y="367" class="mval" text-anchor="middle">·</text><text x="327.5" y="444" class="month" text-anchor="middle">May</text>
+  <rect x="378.8" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="378.8" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="395.8" y="367" class="mval" text-anchor="middle">·</text><text x="395.8" y="444" class="month" text-anchor="middle">Jun</text>
+  <rect x="447.2" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="447.2" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="464.2" y="367" class="mval" text-anchor="middle">·</text><text x="464.2" y="444" class="month" text-anchor="middle">Jul</text>
+  <rect x="515.5" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="515.5" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="532.5" y="367" class="mval" text-anchor="middle">·</text><text x="532.5" y="444" class="month" text-anchor="middle">Aug</text>
+  <rect x="583.8" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="583.8" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="600.8" y="367" class="mval" text-anchor="middle">·</text><text x="600.8" y="444" class="month" text-anchor="middle">Sep</text>
+  <rect x="652.2" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="652.2" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="669.2" y="367" class="mval" text-anchor="middle">·</text><text x="669.2" y="444" class="month" text-anchor="middle">Oct</text>
+  <rect x="720.5" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="720.5" y="428.0" width="34" height="0.0" rx="3" fill="#3fb950"/><text x="737.5" y="367" class="mval" text-anchor="middle">·</text><text x="737.5" y="444" class="month" text-anchor="middle">Nov</text>
+  <rect x="788.8" y="372" width="34" height="56" rx="3" fill="#161b22"/><rect x="788.8" y="372.0" width="34" height="56.0" rx="3" fill="#3fb950"/><text x="805.8" y="367" class="mval" text-anchor="middle">2.7K</text><text x="805.8" y="444" class="month" text-anchor="middle">Dec</text>
+  <line x1="20" y1="460" x2="840" y2="460" stroke="#21262d"/>
+  <text x="20" y="484" class="foot"><tspan class="accent">3</tspan> repositories analyzed · forks, vendored and generated files excluded</text>
+  <text x="840" y="484" class="foot" text-anchor="end">updated 2026-12-27</text>
 </svg>

@@ -1,0 +1,37 @@
+{
+  "owner": "davydashiel",
+  "generated": "2026-12-27",
+  "totals": {
+    "stars": 2,
+    "repositories": 3,
+    "starred_repositories": 2
+  },
+  "top_repository": {
+    "name": "AirBridge",
+    "stars": 1
+  },
+  "change": {
+    "since": null,
+    "stars": null
+  },
+  "repositories": [
+    {
+      "name": "AirBridge",
+      "stars": 1
+    },
+    {
+      "name": "Davy-portfolio",
+      "stars": 1
+    },
+    {
+      "name": "davydashiel",
+      "stars": 0
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-27",
+      "stars": 2
+    }
+  ]
+}

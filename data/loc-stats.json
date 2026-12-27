@@ -1,0 +1,103 @@
+{
+  "generated": "2026-12-27",
+  "totals": {
+    "authored_lines": 2674,
+    "live_lines": 2674,
+    "authored_last_30_days": 2674,
+    "repositories": 3,
+    "public": 3,
+    "private": 0
+  },
+  "top_repositories": [
+    {
+      "name": "davydashiel",
+      "private": false,
+      "live_lines": 2190,
+      "authored_lines": 2190
+    },
+    {
+      "name": "AirBridge",
+      "private": false,
+      "live_lines": 484,
+      "authored_lines": 484
+    },
+    {
+      "name": "Davy-portfolio",
+      "private": false,
+      "live_lines": 0,
+      "authored_lines": 0
+    }
+  ],
+  "languages": [
+    {
+      "name": "Python",
+      "lines": 2516
+    },
+    {
+      "name": "JavaScript",
+      "lines": 117
+    },
+    {
+      "name": "Batchfile",
+      "lines": 17
+    },
+    {
+      "name": "CSS",
+      "lines": 13
+    },
+    {
+      "name": "HTML",
+      "lines": 11
+    }
+  ],
+  "monthly_authored": [
+    {
+      "month": "2026-01",
+      "lines": 0
+    },
+    {
+      "month": "2026-02",
+      "lines": 0
+    },
+    {
+      "month": "2026-03",
+      "lines": 0
+    },
+    {
+      "month": "2026-04",
+      "lines": 0
+    },
+    {
+      "month": "2026-05",
+      "lines": 0
+    },
+    {
+      "month": "2026-06",
+      "lines": 0
+    },
+    {
+      "month": "2026-07",
+      "lines": 0
+    },
+    {
+      "month": "2026-08",
+      "lines": 0
+    },
+    {
+      "month": "2026-09",
+      "lines": 0
+    },
+    {
+      "month": "2026-10",
+      "lines": 0
+    },
+    {
+      "month": "2026-11",
+      "lines": 0
+    },
+    {
+      "month": "2026-12",
+      "lines": 2674
+    }
+  ]
+}

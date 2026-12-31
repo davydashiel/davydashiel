@@ -12,11 +12,12 @@
 </table>
 
 <p align="center">
-  <img src="./assets/davy-profile.webp"
-       width="220"
-       alt="Davy's profile photo">
+  <img
+    src="./assets/davy-profile.webp"
+    width="180"
+    alt="Davy's profile photo"
+  />
 </p>
-
 
 
 

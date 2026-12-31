@@ -11,6 +11,15 @@
 </tr>
 </table>
 
+<p align="center">
+  <img src="./assets/davy-profile.webp"
+       width="220"
+       alt="Davy's profile photo">
+</p>
+
+
+
+
 I'm **Davy**, a student, aspiring software engineer and tech enthusiast. I enjoy learning how technology works and turning ideas into projects.
 
 **Currently exploring:** Python · HTML · CSS · JavaScript

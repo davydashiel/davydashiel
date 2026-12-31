@@ -3,7 +3,9 @@
 <table>
 <tr>
 <td valign="top" width="36%">
-<img src="./assets/davy-ascii.svg" width="100%" alt="Davy terminal ASCII identity graphic" />
+<img src="./assets/davy-profile.webp"
+     width="100%"
+     alt="Davy - Developer" />
 </td>
 <td valign="top" width="64%">
 <img src="./assets/info-card.svg" width="100%" alt="Live GitHub activity dashboard" />
@@ -11,13 +13,6 @@
 </tr>
 </table>
 
-<p align="center">
-  <img
-    src="./assets/davy-profile.webp"
-    width="180"
-    alt="Davy's profile photo"
-  />
-</p>
 
 
 

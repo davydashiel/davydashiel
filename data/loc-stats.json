@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "totals": {
     "authored_lines": 2674,
     "live_lines": 2674,
@@ -52,10 +52,6 @@
   ],
   "monthly_authored": [
     {
-      "month": "2026-01",
-      "lines": 0
-    },
-    {
       "month": "2026-02",
       "lines": 0
     },
@@ -98,6 +94,10 @@
     {
       "month": "2026-12",
       "lines": 2674
+    },
+    {
+      "month": "2027-01",
+      "lines": 0
     }
   ]
 }

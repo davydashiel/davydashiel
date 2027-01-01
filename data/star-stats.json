@@ -1,6 +1,6 @@
 {
   "owner": "davydashiel",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "totals": {
     "stars": 2,
     "repositories": 3,
@@ -11,7 +11,7 @@
     "stars": 1
   },
   "change": {
-    "since": "2026-12-31",
+    "since": "2027-01-01",
     "stars": 0
   },
   "repositories": [
@@ -51,6 +51,10 @@
     },
     {
       "date": "2027-01-01",
+      "stars": 2
+    },
+    {
+      "date": "2027-01-02",
       "stars": 2
     }
   ]

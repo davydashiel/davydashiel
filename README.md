@@ -13,9 +13,6 @@
 </tr>
 </table>
 
-
-
-
 I'm **Davy**, a student, aspiring software engineer and tech enthusiast. I enjoy learning how technology works and turning ideas into projects.
 
 **Currently exploring:** Python · HTML · CSS · JavaScript
@@ -55,31 +52,31 @@ My personal portfolio and web presence.
 
 ### `davydashiel@github ~ $ ./analytics --contributions`
 
-<img src="./assets/contrib-heatmap.svg" width="100%" alt="GitHub contribution heatmap, generated from live contribution data" />
+<img loading="lazy" src="./assets/contrib-heatmap.svg" width="100%" alt="GitHub contribution heatmap, generated from live contribution data" />
 
 ### `davydashiel@github ~ $ ./analytics --languages`
 
-<img src="./assets/languages-donut.svg" width="100%" alt="Programming language distribution across public repositories" />
+<img loading="lazy" src="./assets/languages-donut.svg" width="100%" alt="Programming language distribution across public repositories" />
 
 ### `davydashiel@github ~ $ ./analytics --codebase`
 
-<img src="./assets/codebase-overview.svg" width="100%" alt="Codebase overview" />
+<img loading="lazy" src="./assets/codebase-overview.svg" width="100%" alt="Codebase overview" />
 
 <details>
 <summary><b>View detailed codebase analytics</b></summary>
 
-<img src="./assets/codebase-analytics.svg" width="100%" alt="Detailed repository and codebase analytics" />
+<img loading="lazy" src="./assets/codebase-analytics.svg" width="100%" alt="Detailed repository and codebase analytics" />
 
 </details>
 
 ### `davydashiel@github ~ $ ./stars --all`
 
-<img src="./assets/stars-overview.svg" width="100%" alt="GitHub repository star overview" />
+<img loading="lazy" src="./assets/stars-overview.svg" width="100%" alt="GitHub repository star overview" />
 
 <details>
 <summary><b>View repository star rankings</b></summary>
 
-<img src="./assets/star-stats.svg" width="100%" alt="Stars across Davy's public repositories" />
+<img loading="lazy" src="./assets/star-stats.svg" width="100%" alt="Stars across Davy's public repositories" />
 
 </details>
 

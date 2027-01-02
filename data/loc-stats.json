@@ -1,9 +1,9 @@
 {
   "generated": "2027-01-02",
   "totals": {
-    "authored_lines": 2674,
+    "authored_lines": 3582,
     "live_lines": 2674,
-    "authored_last_30_days": 2674,
+    "authored_last_30_days": 3582,
     "repositories": 3,
     "public": 3,
     "private": 0
@@ -25,7 +25,7 @@
       "name": "Davy-portfolio",
       "private": false,
       "live_lines": 0,
-      "authored_lines": 0
+      "authored_lines": 908
     }
   ],
   "languages": [
@@ -97,7 +97,7 @@
     },
     {
       "month": "2027-01",
-      "lines": 0
+      "lines": 908
     }
   ]
 }

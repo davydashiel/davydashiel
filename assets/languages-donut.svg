@@ -18,20 +18,20 @@
   <text x="430" y="21" class="title" text-anchor="middle">Languages · public repository bytes</text>
   <g>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#161b22" stroke-width="24"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="423.21 29.18" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="16.90 435.49" stroke-dashoffset="-426.21" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="1.45 450.94" stroke-dashoffset="-446.11" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#C1F12E" stroke-width="24" stroke-dasharray="0.50 451.89" stroke-dashoffset="-450.55" transform="rotate(-90 200 142)"/>
-    <text x="200" y="144" class="big" text-anchor="middle">94%</text>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="282.28 170.11" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="149.56 302.83" stroke-dashoffset="-285.28" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="10.32 442.07" stroke-dashoffset="-437.84" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#C1F12E" stroke-width="24" stroke-dasharray="0.50 451.89" stroke-dashoffset="-451.16" transform="rotate(-90 200 142)"/>
+    <text x="200" y="144" class="big" text-anchor="middle">63%</text>
     <text x="200" y="164" class="small" text-anchor="middle">Python</text>
   </g>
   <g>
-    <rect x="380" y="56" width="10" height="10" rx="2" fill="#3572A5"/><text x="400" y="65" class="lang">Python</text><rect x="570" y="57" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="57" width="150.0" height="6" rx="3" fill="#3572A5"/><text x="800" y="65" class="pct" text-anchor="end">94.2%</text>
-    <rect x="380" y="80" width="10" height="10" rx="2" fill="#F1E05A"/><text x="400" y="89" class="lang">JavaScript</text><rect x="570" y="81" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="81" width="7.0" height="6" rx="3" fill="#F1E05A"/><text x="800" y="89" class="pct" text-anchor="end">4.4%</text>
-    <rect x="380" y="104" width="10" height="10" rx="2" fill="#E34C26"/><text x="400" y="113" class="lang">HTML</text><rect x="570" y="105" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="105" width="3.0" height="6" rx="3" fill="#E34C26"/><text x="800" y="113" class="pct" text-anchor="end">1.0%</text>
-    <rect x="380" y="128" width="10" height="10" rx="2" fill="#C1F12E"/><text x="400" y="137" class="lang">Batchfile</text><rect x="570" y="129" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="129" width="3.0" height="6" rx="3" fill="#C1F12E"/><text x="800" y="137" class="pct" text-anchor="end">0.4%</text>
+    <rect x="380" y="56" width="10" height="10" rx="2" fill="#3572A5"/><text x="400" y="65" class="lang">Python</text><rect x="570" y="57" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="57" width="150.0" height="6" rx="3" fill="#3572A5"/><text x="800" y="65" class="pct" text-anchor="end">63.1%</text>
+    <rect x="380" y="80" width="10" height="10" rx="2" fill="#E34C26"/><text x="400" y="89" class="lang">HTML</text><rect x="570" y="81" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="81" width="80.2" height="6" rx="3" fill="#E34C26"/><text x="800" y="89" class="pct" text-anchor="end">33.7%</text>
+    <rect x="380" y="104" width="10" height="10" rx="2" fill="#F1E05A"/><text x="400" y="113" class="lang">JavaScript</text><rect x="570" y="105" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="105" width="7.0" height="6" rx="3" fill="#F1E05A"/><text x="800" y="113" class="pct" text-anchor="end">2.9%</text>
+    <rect x="380" y="128" width="10" height="10" rx="2" fill="#C1F12E"/><text x="400" y="137" class="lang">Batchfile</text><rect x="570" y="129" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="129" width="3.0" height="6" rx="3" fill="#C1F12E"/><text x="800" y="137" class="pct" text-anchor="end">0.3%</text>
   </g>
   <line x1="20" y1="250" x2="840" y2="250" stroke="#21262d"/>
-  <text x="20" y="274" class="foot"><tspan class="accent">3</tspan> repositories · <tspan class="accent">4</tspan> languages · <tspan class="accent">104 KB</tspan> of code</text>
+  <text x="20" y="274" class="foot"><tspan class="accent">3</tspan> repositories · <tspan class="accent">4</tspan> languages · <tspan class="accent">156 KB</tspan> of code</text>
   <text x="840" y="274" class="foot" text-anchor="end">updated 2027-01-02</text>
 </svg>
